@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "modpacks": [
+    {
+      "id": "test-pack",
+      "name": "Test Pack",
+      "description": "Live verification of M2 publish flow",
+      "latest_tag": "test-pack-v1",
+      "latest_version": 1,
+      "updated_at": "1783300555",
+      "manifest_asset": "manifest.json",
+      "mods_asset": "mods.zip"
+    }
+  ]
+}
